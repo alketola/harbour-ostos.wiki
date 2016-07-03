@@ -13,6 +13,7 @@ c) or, implement database conversion. Read table in old format and write it back
 
 ##New features##
 - Swedish translation
+
 ##Incoming features##
 - Improved German translation. I see, it's on the way! Alle Leute will be thankful whenever it comes.
 - There was a request for price counting / followup. Good idea, but it makes everything a bit more complicated. 
