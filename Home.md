@@ -14,7 +14,7 @@ c) or, implement database conversion. Read table in old format and write it back
 ##New features##
 - Swedish translation
 ##Incoming features##
-- Improved German translation. (I see, it's on the way! Alle Leute will be thankful whenever it comes.
+- Improved German translation. I see, it's on the way! Alle Leute will be thankful whenever it comes.
 - There was a request for price counting / followup. Good idea, but it makes everything a bit more complicated. 
 - Simplicity / clutter tradeoff: simple app or all the features.
 - The database boilerplate code in dbaccess.js is a bit dumb, I admit. Surefire yes, performance could be maybe improved with prepared statements, or optimizing SQL access only to app startup and shutdown, or developing even smarter startegy. At times I like to have both belt and suspenders, so Every Change Is a SQL access on the first version.
