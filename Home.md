@@ -2,7 +2,9 @@
 
 ##This is an initial Wiki page.##
 
-The project initiator is on **summer leave now** in summer 2016 for july at least. There are also some hindering issues like home move (the project will stay here, however). If I get back to internet with my main desktop, or can manage to get things working otherwise, I may get back even earlier.
+The project initiator is on **summer leave now** in summer 2016 for july at least. There are also some hindering issues like home move (the project will stay here, however). 
+
+Now in September, the home move is now quite done. I just need to get some energy to make another __sprint__ with the thing. 
 
 ## The roadmap is to be done##
 ###Please take care of database compatibility###
@@ -15,6 +17,7 @@ c) or, implement database conversion. Read table in old format and write it back
 - Swedish translation
 
 ##Incoming features##
+- I have noticed some performance issues, as the list gets a little longer the update lasts annoyingly too long and the user interface becomes unresponsive. This must be addressed with priority.
 - Improved German translation. I see, it's on the way! Alle Leute will be thankful whenever it comes.
 - There was a request for price counting / followup. Good idea, but it makes everything a bit more complicated. 
 - Simplicity / clutter tradeoff: simple app or all the features.
