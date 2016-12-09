@@ -6,6 +6,10 @@ The project initiator is on **summer leave now** in summer 2016 for july at leas
 
 In September 2016, the home move was quite done. It took past mid-October to get back to this.
 
+Now in December I see the need for improvement. I'm using the app almost every day, and see that it becames slow when the list length is past the screen height. Memory consumption is also huge. 
+
+One theory is that the context menus are too heavy to hide. I will have to sit with this...
+
 ## The roadmap is to be done##
 ###Please take care of database compatibility###
 Changes to database should be done so that updating the app keeps user's data unspoiled. Easier said than done, you'll have to:
