@@ -8,7 +8,7 @@ In September 2016, the home move was quite done. It took past mid-October to get
 
 Now in December I see the need for improvement. I'm using the app almost every day, and see that it becames slow when the list length is past the screen height. Memory consumption is also huge. 
 
-One theory is that the context menus are too heavy to hide. I will have to sit with this...
+One theory was that the context menus are too heavy to hide, which proved to be a nice clue. I changed the list items' context menus to be dynamically created and destroyed. The clogging performance of earlier _may_ be because of garbage collection's dump trucks driving in the background. Now I might even putting in some animations, to waste some time!
 
 ## The roadmap is to be done##
 ###Please take care of database compatibility###
@@ -17,7 +17,11 @@ a) leave old fields unchanged
 b) add new fields to new tables
 c) or, implement database conversion. Read table in old format and write it back in new format. Once.
 
-##New features##
+##New highlights of v1.06##
+- Significiantly improved performance
+- Eliminated some bugs in shop handling; also name swith dots and single quotes work now OK.
+
+##New features in v1.05##
 - Swedish translation
 
 ##Incoming features##
