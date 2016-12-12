@@ -19,17 +19,12 @@ c) or, implement database conversion. Read table in old format and write it back
 
 ##New highlights of v1.06##
 - Significiantly improved performance
-- Eliminated some bugs in shop handling; also name swith dots and single quotes work now OK.
+- Eliminated some bugs in shop handling; also name swith dots and single quotes should work now OK.
 
 ##New features in v1.05##
 - Swedish translation
 
 ##Incoming features##
-- I have noticed some performance issues, as the list gets a little longer the update lasts annoyingly too long and the user interface becomes unresponsive. This must be addressed with priority. 
-=> I have found out that couple of things could be done: showing view placeholder during list update and putting update a few seconds ahead of last tap. So the annoyance of update will be when one has really stopped ticking away bought items.
-
-- Improved German translation. I see, it's on the way! Alle Leute will be thankful whenever it comes.
 - There was a request for price counting / followup. Good idea, but it makes everything a bit more complicated. 
 - Simplicity / clutter tradeoff: simple app or all the features.
 - The database boilerplate code in dbaccess.js is a bit dumb, I admit. Surefire yes, profiling showed that it's not propably the performance bottleneck, but GUI. One could optimize SQL access only to app startup and shutdown, or developing even smarter startegy. At times I like to have both belt and suspenders, so Every Change Is a SQL access on the first version.
-- The page change animation seems to clog in the middle, but it looks that some other apps may have the problem too, so this isn't so specific to Ostos. Is the Android emulator and many Android services running in the background the culprit?
