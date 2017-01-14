@@ -3,11 +3,11 @@
 ##This is a Wiki page looking for its form.##
 
 ##Latest news##
-Now in December 2016 it was obvious that something's wrong. I'm using the app almost every day, and see that it becames slow when the list length is past the screen height. Memory consumption is also huge. 
+December 2016 it was obvious that something's wrong. I'm using the app almost every day, and see that it became slow when the list length is past the screen height. Memory consumption is also huge. 
 
 One issue was that the context menus are too heavy to hide, which proved to be a nice clue. I changed the list items' context menus to be dynamically created and destroyed. The clogging performance of earlier _may_ be because of garbage collection's dump trucks driving in the background. Now I might even putting in some animations, to waste some time!
 
-Second issue was that I had understood something wrong about Silica PageStack. If one pushes the presumably same page to page stack, it is added again to the top of pageStack of the app, and the other pages seem to remain in memory. Looks like there is no garbage collection that would clean up orphaned objects.
+Second issue was that I had understood something wrong about Silica PageStack. Eye on pageStack.depth. If one pushes the presumably same page to page stack, it is added again to the top of pageStack of the app, and the other pages seem to remain in memory. Looks like there is no garbage collection that would clean up orphaned objects. 
 
 Solution to second issue is to pageStack.clear() and pageStack.push(Qt.resolvedURL("FirstPage.qml"). Never got working from a Dialog, Forward navigation Replace or Pop to Qt.resolvedURL("FirstPage.qml" will fail (transition in progress). Only PageStackAction.Push works and that leads to a very deep PageStack and problems.
 
