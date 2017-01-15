@@ -3,16 +3,7 @@
 ##This is a Wiki page looking for its form.##
 
 ##Latest news##
-In December 2016 it was obvious that something's wrong. I'm using the app almost every day, and see that it became slow when the list length is past the screen height. Memory consumption is also huge. 
-
-One issue was that the context menus are too heavy to hide, which proved to be a nice clue. I changed the list items' context menus to be dynamically created and destroyed. The clogging performance of earlier _may_ be because of garbage collection's dump trucks driving in the background. Now I might even putting in some animations, to waste some time!
-
-Second issue was that I had understood something wrong about Silica PageStack. Eye on pageStack.depth. If one pushes the presumably same page to page stack, it is added again to the top of pageStack of the app, and the other pages seem to remain in memory. Looks like there is no garbage collection that would clean up orphaned objects. 
-
-Solution to second issue is to pageStack.clear() and pageStack.push(Qt.resolvedURL("FirstPage.qml"). Never got working from a Dialog, Forward navigation Replace or Pop to Qt.resolvedURL("FirstPage.qml" will fail (transition in progress). Only PageStackAction.Push works and that leads to a very deep PageStack and problems.
-
-I've put a button there (ItemEditPage.qml), because Dialog.accept() caused problems to me, if you want to go back.
-
+Please see blog page for news
 ## Dear contributers:##
 ###Please take care of database compatibility###
 Changes to database should be done so that updating the app keeps user's data unspoiled. Easier said than done, you'll have to:
@@ -20,17 +11,23 @@ a) leave old fields unchanged
 b) add new fields to new tables
 c) or, implement database conversion. Read table in old format and write it back in new format. Once.
 
-##New highlights of v1.06##
-- Significiantly improved performance
-- Eliminated some bugs in shop handling; also name swith dots and single quotes should work now OK.
+##Highlights for v1.07-alpha##
+This is not fully tested. The shop selection now allows selection of multiple shops to display.
+In order to allow for multiple shop selection, I had to work with the Sqlite3 interface. Someone wished that the list ordering could take in account the class of the item, and so it does; the class is a criterion for ordering, but the ordering isn't then fully obvious. They are ORDERed BY 
 
-##New features in v1.05##
-- Swedish translation
+1. state ASCending 
+1. class ASCscending
+1. internal sequence number DESCending (you have to see code to understand this)
+1. name ASCending
+
+The use of Qt list section might come in question, or coloring classes differently, but that'll be later.
 
 ##Incoming features##
 - 1.07 is the next major change, an alpha is committed, with:
 -- more performance improvement 
--- Shop filtering (called earlier selection) is moved to a new page; there is a button on the first page. Selection of multiple shops is supported
+-- Shop filtering (called earlier selection) is moved to a new page; there is a button on the first page. 
+-- Corrected translations, hopefully improved
+Selection of multiple shops is supported
 -- need of correcting translations 
 -- I will leave database access and dbaccess.js with the present architecture for now. 
 ##Wishlist##
