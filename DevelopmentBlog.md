@@ -1,4 +1,4 @@
-### 15.1.2017 ###
+## 15.1.2017 ###
 Updated translations to be again functional. v1.06 has had problems with this like everything does not appear translated. Had to work a few hours with .ts files. I have added some translations myself, maybe changed something, which I sincerely hope not to annoy anybody. Feel free to contribute to translations. I haven't included interface for the translation interface for the translation service advertised in Issues.
 
 There are some changes in-between that need further explanation.
@@ -6,7 +6,8 @@ There are some changes in-between that need further explanation.
 The ordering of the shopping list has changed alightly. In order to enlighten how the items are now ordered, here's the SQL query:
 
 `SELECT rowid, * FROM shoppinglist WHERE NOT istat=\"'+excluded_state+'\" '+shopfilterstring+' ORDER BY istat ASC, iclass ASC, seq DESC, iname ASC  ;`
-### 14.1.2017 ###
+
+## 14.1.2017 ##
 In December 2016 it was obvious that something's wrong. I'm using the app almost every day, and see that it became slow when the list length is past the screen height. Memory consumption is also huge. 
 
 One issue was that the context menus are too heavy to hide, which proved to be a nice clue. I changed the list items' context menus to be dynamically created and destroyed. The clogging performance of earlier _may_ be because of garbage collection's dump trucks driving in the background. Now I might even putting in some animations, to waste some time!
@@ -16,3 +17,11 @@ Second issue was that I had understood something wrong about Silica PageStack. E
 Solution to second issue is to pageStack.clear() and pageStack.push(Qt.resolvedURL("FirstPage.qml"). Never got working from a Dialog, Forward navigation Replace or Pop to Qt.resolvedURL("FirstPage.qml" will fail (transition in progress). Only PageStackAction.Push works and that leads to a very deep PageStack and problems.
 
 I've put a button there (ItemEditPage.qml), because Dialog.accept() caused problems to me, if you want to go back.
+
+## Earlier in 2016 ##
+###New highlights of v1.06###
+- Significiantly improved performance
+- Eliminated some bugs in shop handling; also name swith dots and single quotes should work now OK.
+
+###New features in v1.05###
+- Swedish translation
