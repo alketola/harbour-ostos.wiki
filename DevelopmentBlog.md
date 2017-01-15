@@ -1,5 +1,5 @@
 ## 15.1.2017 ###
-Updated translations to be again functional. v1.06 has had problems with this like everything does not appear translated. Had to work a few hours with .ts files. I have added some translations myself, maybe changed something, which I sincerely hope not to annoy anybody. Feel free to contribute to translations. I haven't included interface for the translation interface for the translation service advertised in Issues.
+Updated translations to be again functional. v1.06 has had problems with this like everything does not appear translated. Had to work a few hours with .ts files. I have added some translations myself, maybe changed something, which I sincerely hope not to annoy anybody. Feel free to contribute to translations. I haven't included interface for the translation interface for the _www.transifex.com_ translation service advertised in Issues.
 
 There are some changes in-between that need further explanation.
 
