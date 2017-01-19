@@ -1,3 +1,8 @@
+## 19.1.2017 ##
+During the first days of the week, I had some trouble getting the app to Jolla Store. Code or comments may not contain `/home/nemo`, because the RPM validator will think it's a hardcoded path. When versioning UI components, like I versioned Button.qml to SpecialButton.qml, one must not `import Salifish.Silica.private 1.0`.
+
+Jolla Shop also had a very large delay to deliver the correct version. After uploading 1.8-0, Jolla Shop still delivered 1.6-0, claiming it's 1.8-0.
+
 ## 15.1.2017 ###
 Updated translations to be again functional. v1.06 has had problems with this like everything does not appear translated. Had to work a few hours with .ts files. I have added some translations myself, maybe changed something, which I sincerely hope not to annoy anybody. Feel free to contribute to translations. I haven't included interface for the translation interface for the _www.transifex.com_ translation service advertised in Issues.
 
