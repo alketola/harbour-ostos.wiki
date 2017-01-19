@@ -23,7 +23,7 @@ c) or, implement database conversion. Read table in old format and write it back
 * I will leave database access and dbaccess.js with the present architecture for now. 
 
 ##Highlights for v1.07-alpha##
-This is not fully tested. The shop selection now allows selection of multiple shops to display.
+This was not fully tested. The shop selection now allows selection of multiple shops to display.
 In order to allow for multiple shop selection, I had to work with the Sqlite3 interface. Someone wished that the list ordering could take in account the class of the item, and so it does; the class is a criterion for ordering, but the ordering isn't then fully obvious. They are ORDERed BY 
 
 1. state ASCending 
@@ -31,7 +31,9 @@ In order to allow for multiple shop selection, I had to work with the Sqlite3 in
 1. internal sequence number DESCending (you have to see code to understand this)
 1. name ASCending
 
-The use of Qt list section might come in question, or coloring classes differently, but that'll be later.
+The query statement is assembled as a string.
+
+The use of SectionHeaders is the way it was implemented in the list.
 
 ##Incoming features##
 - Next release will come before summer 2017 (not very soon)
