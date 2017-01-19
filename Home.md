@@ -12,15 +12,15 @@ b) add new fields to new tables
 c) or, implement database conversion. Read table in old format and write it back in new format. Once.
 
 ##New features##
-- 1.08 is major change compared to 1.06, with:
--- more performance improvement 
--- Shop filtering (called earlier selection) is moved to a new page; there is a button on the first page. 
--- Corrected translations, hopefully improved
--- Selection of multiple shops is supported
--- Option storage is fully working
--- Section division by item Class (iclass DB field), ordering and section heading display as options
--- translations corrected, English, German (de), Spanish (es) remain non-native (my translation)
--- I will leave database access and dbaccess.js with the present architecture for now. 
+1.08 is a major change compared to 1.06 (The versions in Jolla Shop)
+* more performance improvement 
+* Shop filtering (called earlier selection) is moved to a new page; there is a button on the first page. 
+* Corrected translations, hopefully improved
+* Selection of multiple shops is supported
+* Option storage is fully working
+* Section division by item Class (iclass DB field), ordering and section heading display as options
+* translations corrected, English, German (de), Spanish (es) remain non-native (my translation)
+* I will leave database access and dbaccess.js with the present architecture for now. 
 
 ##Highlights for v1.07-alpha##
 This is not fully tested. The shop selection now allows selection of multiple shops to display.
@@ -35,7 +35,7 @@ The use of Qt list section might come in question, or coloring classes different
 
 ##Incoming features##
 - Next release will come before summer 2017 (not very soon)
-- CSV import / export is a good idea
+- CSV import / export is a good idea, and quite easy to implement
 
 ##Wishlist##
 - There was a request for price counting / followup. Good idea, but it makes everything a bit more complicated. 
