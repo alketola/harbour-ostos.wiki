@@ -36,8 +36,8 @@ The query statement is assembled as a string.
 The use of SectionHeaders is the way it was implemented in the list.
 
 ##Incoming features##
-- Next release will come before summer 2017 (not very soon)
-- CSV import / export is a good idea, and quite easy to implement
+- Next release will come in june 2017
+- Working on database CSV export and import. Quite lot of work, have to do part of it in Qt C++.
 
 ##Wishlist##
 - There was a request for price counting / followup. Good idea, but it makes everything a bit more complicated. 
