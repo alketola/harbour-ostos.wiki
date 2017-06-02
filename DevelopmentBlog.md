@@ -1,3 +1,13 @@
+## 2.6.2017 ##
+I was off the development for four months. I was studying, because I had to think about my present and future, and because I got a ticket to a free course. I'm now certified Android Associate Developer. Google gave me that, Jolla has yielded me nothing but this greatly unprofitable project.
+
+I also switched my everyday phone to BQ Aquaris U plus (Android 7), because it just works better. It is also designed and some software developed in the area where I live.
+
+Still, I'm back to work on this. I don't like to abandon projects just like that. I'm working on database backup, and have some progress. 
+- There are now filester.h and Filester.cpp to give file access via Qt C++.
+- BackupDialog.qml will handle the backup configuration
+- I borrowed https://github.com/codeandcreate/harbour-cac-fileSelect to save some effort on file selection dialog.
+
 ## 19.1.2017 ##
 During the first days of the week, I had some trouble getting the app to Jolla Store. Code or comments may not contain `/home/nemo`, because the RPM validator will think it's a hardcoded path. When versioning UI components, like I versioned Button.qml to SpecialButton.qml, one must not `import Salifish.Silica.private 1.0`.
 
