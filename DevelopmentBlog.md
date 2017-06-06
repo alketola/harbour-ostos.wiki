@@ -1,3 +1,23 @@
+## 6.6.2017 ##
+The SailfishOS examples about PageStack usage are very naïves. Popping pages is not that simple as one might thought, but it is needeed every time when there is an interrogation sequence from a page to another, which is then finished, and the natural returning point is the main page.
+
+Who would have thought that one has to specify acceptDestination like this:
+
+    Dialog {
+        id: backupDialog
+        acceptDestination: pageStack.find(function(page) {
+            return page.pagemark==="firstPage";
+        });
+    acceptDestinationAction: PageStackAction.Pop
+
+...where one had tho add a property to the first page like this:
+
+    Page {
+        id: firstPage
+        property string pagemark: "firstPage"
+
+I creted property "pagemark" because id: cannot be read!!
+
 ## 2.6.2017 ##
 I was off the development for four months. I was studying, because I had to think about my present and future, and because I got a ticket to a free course. I'm now certified Android Associate Developer. Google gave me that, Jolla has yielded me nothing but this greatly unprofitable project.
 
